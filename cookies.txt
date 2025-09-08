@@ -1,0 +1,20 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+discord.com	TRUE	/	FALSE	1999999999	__dcfduid	2871fa508b9d11f0bc4edb86b5aa51de
+discord.com	TRUE	/	FALSE	1999999999	__sdcfduid	2871fa518b9d11f0bc4edb86b5aa51de118e1a6da0b6e374f5726735bd2a9e5be93a31f067b13347b9a62b3fffdcf639
+.x.com	TRUE	/	FALSE	1999999999	guest_id_marketing	v1%3A175721678469425313
+.x.com	TRUE	/	FALSE	1999999999	guest_id_ads	v1%3A175721678469425313
+.x.com	TRUE	/	FALSE	1999999999	personalization_id	v1_+UNZbihtDHtTY8yzCbC3ag=="
+.x.com	TRUE	/	FALSE	1999999999	guest_id	v1%3A175721678469425313
+.x.com	TRUE	/	FALSE	1999999999	__cf_bm	tA4GGxX7rYgOpchb4eUwDxWfAI5IkWBFF_DsZ.EVD6o-1757216784-1.0.1.1-huHSoBEaqzS0TLVyA6LUOcw.jRqMF24fYFFnMXTHdafEYkRwjJUWWUx.Uza_F2YifzOhA3fZacAkkpItnhPNT5cxUKvgoKDKxbPxx2k5qik
+x.com	TRUE	/	FALSE	1999999999	SameSite	None
+.discordapp.com	TRUE	/	FALSE	1999999999	__cf_bm	EW1EbBYroVztwhnZz7zJZT2zeNmOYPzezI4bp0trMT0-1757216947-1.0.1.1-njrVsE5xyWVz5.lwK3C9iptalru75yh4ZuXRi3yItMHxyL766IM.FR4902owi5cWLI5Sl47kLemgEKehcEUUB5E_MIjntZaardLaUSal1IU
+.discordapp.com	TRUE	/	FALSE	1999999999	_cfuvid	0u_2f7X8XkN_wpyGRihlG9EVwV.kbS06Kur8h3c9KVs-1757216947457-0.0.1.1-604800000
+cdn.discordapp.com	TRUE	/	FALSE	1999999999	SameSite	None
+.discord.com	TRUE	/	FALSE	1999999999	__cfruid	6c63e860a0be1962e6c098e70d0406f26344c047-1757216949
+.discord.com	TRUE	/	FALSE	1999999999	_cfuvid	maCHcYCAAgYAM8E8QKGyOC3tpOgadhYKtd9T1GivE_w-1757216949842-0.0.1.1-604800000
+discord.com	TRUE	/	FALSE	1999999999	SameSite	None
+screenshot.trickle.so	TRUE	/	FALSE	1999999999	SameSite	None
+.cdn.webflow.com	TRUE	/	FALSE	1999999999	_cfuvid	iLpdLlhezzfZ3BPw9slJXOvXs1eTbwXY_PfMZ9jRMF0-1757217386138-0.0.1.1-604800000
+content.trickle.so	TRUE	/	FALSE	1999999999	SameSite	None
+
